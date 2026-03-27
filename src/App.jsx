@@ -1,4 +1,5 @@
 import { useState } from "react";
+import FlowPlayer from "./FlowPlayer.jsx";
 
 const colors = {
   bg: "#0D0F14",
@@ -443,7 +444,7 @@ const SectionTitle = ({ icon, title, sub }) => (
 // ─── NAV ──────────────────────────────────────────────────────────────────────
 const tabs = [
   { id: "summary", label: "Riassunto" },
-  { id: "flow", label: "Flusso conversazionale" },
+  { id: "flow", label: "Simulatore flusso" },
   { id: "tech", label: "Capitolato tecnico" },
   { id: "steps", label: "Prossimi passi" },
   { id: "people", label: "Partecipanti" },
@@ -520,7 +521,7 @@ export default function App() {
       {/* Content */}
       <main style={{ maxWidth: 1100, margin: "0 auto", padding: "32px 40px" }}>
         {activeTab === "summary" && <CallSummary />}
-        {activeTab === "flow" && <FlowDiagram />}
+        {activeTab === "flow" && <FlowPlayer />}
         {activeTab === "tech" && <TechSpec />}
         {activeTab === "steps" && <NextSteps />}
         {activeTab === "people" && <Participants />}
